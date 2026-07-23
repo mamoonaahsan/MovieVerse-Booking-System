@@ -73,5 +73,3 @@ Exit
 
 ⭐ 8086 Assembly Language Project  
 🎓 Developed using VS Code + MASM/TASM
-
-## 📂 Project Structure
